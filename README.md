@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Shail Mehta
 <p align="left">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&pause=1000&color=21759B&width=650&lines=Senior+WordPress+Developer;WordPress+Core+Contributor;Gutenberg+Contributor;Building+Modern+WordPress+Experiences" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&pause=1000&color=21759B&width=650&lines=Senior+WordPress+Developer;WordPress+Core+Contributor;Gutenberg+Contributor;Open+to+Open-Source+Sponsorships" alt="Typing SVG" />
 </p>
 
 With <strong>9+ years of experience</strong>, I specialize in building scalable WordPress solutions, custom themes, custom plugins, and modern block-based experiences.
@@ -11,8 +11,9 @@ With <strong>9+ years of experience</strong>, I specialize in building scalable 
 - 🌐 WordPress Multisite & Multilingual Websites
 - 🛠️ Advanced Custom Fields (ACF)
 - 🎨 Elementor, Beaver Builder, WPBakery, Divi, Thrive & Fusion Builder
-- 🚀 Active WordPress Core & Gutenberg contributor
+- 🚀 Active WordPress Core & Gutenberg contributor (Noteworthy Contributor in WordPress 6.5 – 7.1)
 - 🎨 Contributed to Ipsum, Twenty Twenty-Five and Twenty Twenty-Four themes.
+- 💖 **Open to Open-Source Sponsorships** - Looking for individual & corporate sponsors to sustain my WordPress Core & Gutenberg contributions
 - 📫 Email: **[shailmehta25@gmail.com](mailto:shailmehta25@gmail.com)**
 
 ---
@@ -35,6 +36,20 @@ With <strong>9+ years of experience</strong>, I specialize in building scalable 
 | **Open Source** | Active pull request reviews, issue verification, and community collaboration. |
 
 👉 **[View My Official WordPress.org Contributor Profile & Badges ↗](https://profiles.wordpress.org/shailu25/)**
+
+---
+
+## 💖 Sponsor My Open-Source WordPress Work
+
+I am actively **looking for sponsorships** (individual backers, agencies, and **Five for the Future** partners) to dedicate more consistent hours toward WordPress Core tickets, Gutenberg block improvements, documentation, and patch testing.
+
+- 🛠️ **What Your Sponsorship Supports:** Core bug fixes, Gutenberg enhancements, bundled theme updates, and community patch reviews.
+- 🤝 **Company & Agency Sponsorships:** Looking to sponsor open-source WordPress development or collaborate? Reach out at **[shailmehta25@gmail.com](mailto:shailmehta25@gmail.com)**.
+
+<p align="left">
+  <a href="https://github.com/sponsors/shail-mehta"><img src="https://img.shields.io/badge/Sponsor%20on%20GitHub-EA4AAA?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="Sponsor on GitHub" /></a>
+  <a href="https://buymeacoffee.com/shailmehtae"><img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black" alt="Buy Me a Coffee" /></a>
+</p>
 
 ---
 
