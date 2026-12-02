@@ -43,7 +43,6 @@ With <strong>9+ years of experience</strong>, I specialize in building scalable 
 
 I am actively **looking for sponsorships** (individual backers, agencies, and **Five for the Future** partners) to dedicate more consistent hours toward WordPress Core tickets, Gutenberg block improvements, documentation, and patch testing.
 
-- 🛠️ **What Your Sponsorship Supports:** Core bug fixes, Gutenberg enhancements, bundled theme updates, and community patch reviews.
 - 🤝 **Company & Agency Sponsorships:** Looking to sponsor open-source WordPress development or collaborate? Reach out at **[shailmehta25@gmail.com](mailto:shailmehta25@gmail.com)**.
 
 <p align="left">
