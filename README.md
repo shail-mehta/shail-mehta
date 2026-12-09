@@ -11,7 +11,7 @@ With <strong>9+ years of experience</strong>, I specialize in building scalable 
 - 🌐 WordPress Multisite & Multilingual Websites
 - 🛠️ Advanced Custom Fields (ACF)
 - 🎨 Elementor, Beaver Builder, WPBakery, Divi, Thrive & Fusion Builder
-- 🚀 Active WordPress Core & Gutenberg contributor (Noteworthy Contributor in WordPress 6.5 – 7.1)
+- 🚀 Active WordPress Core & Gutenberg contributor (Noteworthy Contributor in WordPress 6.5 – 7.2)
 - 🎨 Contributed to Ipsum, Twenty Twenty-Five and Twenty Twenty-Four themes.
 - 💖 **Open to Open-Source Sponsorships** - Looking for individual & corporate sponsors to sustain my WordPress Core & Gutenberg contributions
 - 📫 Email: **[shailmehta25@gmail.com](mailto:shailmehta25@gmail.com)**
