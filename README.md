@@ -58,13 +58,6 @@ I am actively **looking for sponsorships** (individual backers, agencies, and **
   <img src="https://skillicons.dev/icons?i=wordpress,php,js,react,html,css,sass,mysql,git,github,vscode,docker" alt="Tech Stack" />
 </p>
 
----
-
-## 🔥 Contribution Streak
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=shail-mehta&theme=transparent&hide_border=true" alt="GitHub Contribution Streak" />
-</p>
 
 ---
 
